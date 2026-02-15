@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+    <style>
+        table{
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        td, th{
+            border: 1px solid black;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!--busqueda por nombre-->
+    <input type="text" id="texto">
+    <input type="button" value="Buscar" id="boton">
+
+    <!--1a. muestra la tabla con los resultados-->
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Calle</th>
+                <th>Ciudad</th>
+            </tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+    </table>
+
+<script src="tarea1.js"></script>
+</body>
+</html>
